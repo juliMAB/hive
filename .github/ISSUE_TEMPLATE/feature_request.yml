@@ -1,0 +1,33 @@
+name: Proponer una mejora
+description: Una idea o una función que falta.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Para cambios grandes o de diseño, contá primero el problema y el caso de uso.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué problema resuelve
+      description: Describí el caso de uso y por qué es útil.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: Cómo imaginas la solución. Si toca la seguridad o la validación de rutas, explicalo.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+  - type: checkboxes
+    id: seguridad
+    attributes:
+      label: Seguridad
+      options:
+        - label: Entiendo que la validación de rutas vive en el agente y no debe moverse al servidor.

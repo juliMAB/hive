@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- LaunchAgent (sesión del usuario, no LaunchDaemon): necesita la sesión para
+     tener acceso a ~/Desktop y ~/Documents vía TCC. Reemplazar __HOME__. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.hive.agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__HOME__/.local/bin/hive-agent</string>
+    <string>--config</string>
+    <string>__HOME__/Library/Application Support/hive/agent.toml</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict><key>RUST_LOG</key><string>info</string></dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>10</integer>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/hive-agent.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/hive-agent.log</string>
+</dict>
+</plist>

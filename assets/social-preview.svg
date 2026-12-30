@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
+  <title id="t">hive — servidor MCP y agentes por Tailscale</title>
+  <desc id="d">hive: servidor MCP y agentes para tus equipos a través de Tailscale.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#101a2e"/>
+      <stop offset="1" stop-color="#1a1408"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <g stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.8" fill="none">
+    <path d="M 940 150 L 1012 172 L 1012 236 L 946 272 L 878 240 L 878 176 Z"/>
+    <path d="M 1012 172 L 1084 146 L 1146 180 L 1146 244 L 1084 278 L 1012 236"/>
+    <path d="M 946 272 L 946 326 L 1018 358 L 1088 330 L 1084 278"/>
+    <path d="M 878 176 L 810 148 L 750 180 L 750 244 L 810 276 L 878 240"/>
+    <path d="M 1018 358 L 1018 420"/>
+    <path d="M 810 276 L 810 340 L 872 372"/>
+  </g>
+  <g fill="#f59e0b">
+    <circle cx="940" cy="150" r="7"/><circle cx="1012" cy="172" r="8"/><circle cx="1084" cy="146" r="6"/>
+    <circle cx="1146" cy="180" r="7"/><circle cx="1146" cy="244" r="6"/><circle cx="1084" cy="278" r="8"/>
+    <circle cx="1018" cy="358" r="7"/><circle cx="946" cy="326" r="6"/><circle cx="878" cy="240" r="7"/>
+    <circle cx="878" cy="176" r="6"/><circle cx="810" cy="148" r="6"/><circle cx="750" cy="180" r="7"/>
+    <circle cx="750" cy="244" r="6"/><circle cx="810" cy="276" r="7"/><circle cx="810" cy="340" r="6"/>
+    <circle cx="872" cy="372" r="5"/>
+  </g>
+  <circle cx="1012" cy="230" r="70" fill="#f59e0b" opacity="0.28" filter="url(#blur)"/>
+
+  <g transform="translate(86 150)">
+    <path d="M 26 0 L 52 15 L 52 45 L 26 60 L 0 45 L 0 15 Z" fill="#f59e0b"/>
+    <path d="M 26 13 L 39 20.5 L 39 35.5 L 26 43 L 13 35.5 L 13 20.5 Z" fill="#0b1220"/>
+    <circle cx="26" cy="28" r="5" fill="#f59e0b"/>
+  </g>
+  <text x="86" y="300" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="104" font-weight="800" fill="#ffffff" letter-spacing="-3">hive</text>
+  <text x="90" y="356" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#fbbf24">Servidor MCP + agentes por Tailscale</text>
+  <text x="90" y="400" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" fill="#94a3b8">Código en el repo · datos, memoria y credenciales en tu infraestructura</text>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+    <rect x="90" y="444" width="104" height="38" rx="19" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="142" y="469" fill="#fbbf24" text-anchor="middle">Rust</text>
+    <rect x="206" y="444" width="104" height="38" rx="19" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="258" y="469" fill="#fbbf24" text-anchor="middle">MCP</text>
+    <rect x="322" y="444" width="140" height="38" rx="19" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="392" y="469" fill="#fbbf24" text-anchor="middle">Tailscale</text>
+    <rect x="474" y="444" width="140" height="38" rx="19" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="544" y="469" fill="#fbbf24" text-anchor="middle">Open source</text>
+  </g>
+  <text x="90" y="560" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#64748b">github.com/juliMAB/hive</text>
+  <text x="1190" y="600" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#475569" text-anchor="end">MIT · 2026</text>
+</svg>

@@ -1,0 +1,7 @@
+/target
+*.token
+*.db
+
+# Auditoría de secretos (local, no se versiona)
+docs/auditoria-secretos/
+.DS_Store

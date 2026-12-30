@@ -1,0 +1,8 @@
+# 100.64.0.10 es un placeholder: reemplazarlo por la IP tailnet real del servidor.
+server_url = "ws://100.64.0.10:7411/agent"
+token_file = "~/.config/hive/agent.token"   # mode 600
+allowed_roots = ["~/Desktop", "~/Documents", "~/proyectos"]
+max_write_bytes = 1048576
+# Alias extra (los de fábrica: escritorio/desktop, documentos/documents, descargas/downloads)
+[aliases]
+proyectos = "~/proyectos"

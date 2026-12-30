@@ -1,0 +1,27 @@
+# Ejemplo de configuración del servidor hive.
+# Copialo a ~/.config/hive/server.toml (mode 600) y reemplazá los placeholders.
+# Los valores reales viven fuera del repo.
+
+# Listeners (obligatorios). 100.64.0.10, hive-server y tailXXXX son placeholders.
+agent_listen = "100.64.0.10:7411"
+admin_listen = "127.0.0.1:7410"           # tiene que ser loopback
+mcp_tailnet_listen = "100.64.0.10:7410"
+mcp_allowed_hosts = ["localhost", "127.0.0.1", "100.64.0.10", "hive-server", "hive-server.tailXXXX.ts.net"]
+
+# Estado y memoria (fuera del repo). Las rutas aceptan ~ inicial.
+# data_dir = "~/.local/state/hive"
+# memory_dir = "~/.local/share/hive/memory"
+
+# Endpoint compatible con OpenAI (/v1/embeddings); se usa el modelo embeddinggemma.
+# embed_url = "http://127.0.0.1:8097/v1/embeddings"
+
+# Registro de proyectos válidos para upload_file.
+# projects_registry = "~/proyectos/registro.json"
+
+# Comandos opcionales (se les agrega el texto al final).
+# notify_cmd = ["mi-notificador", "enviar", "--destino", "<id>", "-m"]
+# delegate_cmd = ["mi-agente", "run", "--agent", "main"]
+# note_cmd = ["mi-nota", "--fuente", "hive"]
+
+# Dominios de email públicos que no se redactan al indexar (vacío = se redactan todos).
+# public_email_domains = ["example.com"]

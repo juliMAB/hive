@@ -1,0 +1,18 @@
+[Unit]
+Description=hive-server (MCP + agentes por Tailscale)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=%h/proyectos/hive/target/release/hive-server serve
+Environment=RUST_LOG=info
+# Si Tailscale todavía no levantó la IP al arrancar, el bind falla: reintentar.
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=%h/.local/state/hive %h/.config/hive
+
+[Install]
+WantedBy=default.target
