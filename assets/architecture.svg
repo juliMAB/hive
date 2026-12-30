@@ -55,7 +55,7 @@
 
   <rect x="62" y="672" width="226" height="82" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
   <text x="78" y="700" class="item" font-weight="600">Se compila → binarios.</text>
-  <text x="78" y="724" class="small">Cada instalación lee su propia configuración fuera del repo.</text>
+  <text x="78" y="724" class="small">Lee su config local, fuera del repo.</text>
 
   <text x="62" y="792" class="small">Los datos consultados se leen</text>
   <text x="62" y="812" class="small">en local (memory_dir + índice).</text>
