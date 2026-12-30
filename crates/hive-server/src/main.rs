@@ -20,7 +20,7 @@ use std::sync::Arc;
 use tracing::info;
 
 #[derive(Parser)]
-#[command(version, about = "Servidor central de la colmena")]
+#[command(version, about = "Servidor central de hive")]
 struct Cli {
     /// Config (por defecto ~/.config/hive/server.toml; si no existe se usan valores por defecto)
     #[arg(long, global = true)]

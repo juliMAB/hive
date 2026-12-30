@@ -1,4 +1,4 @@
-//! Protocolo servidor <-> agente de la colmena.
+//! Protocolo servidor <-> agente de hive.
 //!
 //! Transporte: WebSocket sobre Tailscale, un mensaje JSON por frame de texto.
 //! El agente abre la conexión (`GET /agent` con `Authorization: Bearer <token>`),

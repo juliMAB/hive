@@ -51,7 +51,7 @@ pub async fn create_file(
 }
 
 // ---------------------------------------------------------------- altas y bajas
-// Las usa el panel local (/colmena) a través de su proxy. Solo loopback + token admin.
+// Las usa el panel local a través de su proxy. Solo loopback + token admin.
 
 fn valid_name(n: &str) -> bool {
     !n.is_empty()

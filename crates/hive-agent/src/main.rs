@@ -22,7 +22,7 @@ use tracing::{error, info, warn};
 #[derive(Parser)]
 #[command(
     version,
-    about = "Agente de la colmena: ejecuta acciones locales pedidas por hive-server"
+    about = "Agente de hive: ejecuta acciones locales pedidas por hive-server"
 )]
 struct Cli {
     /// Ruta de la config (por defecto <config_dir>/hive/agent.toml)

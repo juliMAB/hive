@@ -204,7 +204,7 @@ impl HiveMcp {
     }
 
     #[tool(
-        description = "Lista los equipos de la colmena: nombre, si está en línea, sistema operativo, hostname, última señal de vida (unix) y rutas permitidas. Usala para elegir el `device` de las otras herramientas.",
+        description = "Lista los equipos de hive: nombre, si está en línea, sistema operativo, hostname, última señal de vida (unix) y rutas permitidas. Usala para elegir el `device` de las otras herramientas.",
         annotations(
             title = "Listar equipos",
             read_only_hint = true,
